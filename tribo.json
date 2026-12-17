@@ -1,0 +1,21 @@
+{
+  "nome": "Tribo LoopCraft",
+  "versao": "0.1.1",
+  "categoria": "Mídia",
+  "descricao": "Criação de batidas, padrões e músicas em WebAssembly (Canvas), integrada ao Saci.",
+  "licenca": "MIT OR Apache-2.0",
+  "schema": 1,
+  "uuid": "30222b9d-1b46-52c8-8383-d0754f3a03c4",
+  "id": "tribo-os--30222b9d1b4652c88383d0754f3a03c4",
+  "icone": "icon.svg",
+  "entrada": "index.html",
+  "tipo": "web",
+  "modulo": null,
+  "servicos": [],
+  "dependencias": [],
+  "permissoes": [],
+  "mimeTypes": [
+    "audio/wav",
+    "audio/midi"
+  ]
+}
